@@ -1,0 +1,25 @@
+================================================================================
+BEE CLASSIFICATION RESULTS
+================================================================================
+
+Decision Tree:
+  Accuracy: 0.9130
+
+Logistic Regression:
+  Accuracy: 0.9710
+
+K-Nearest Neighbors:
+  Accuracy: 0.9420
+
+Random Forest:
+  Accuracy: 0.9855
+
+Gradient Boosting:
+  Accuracy: 0.9565
+
+SVM:
+  Accuracy: 1.0000
+
+
+🏆 Best Model: SVM
+   Accuracy: 1.0000

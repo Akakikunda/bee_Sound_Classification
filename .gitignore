@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+env/
+ENV/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data files (too large for GitHub)
+data/raw/
+data/processed/
+data/features/
+*.wav
+*.mp3
+*.lab
+
+# Model files (large)
+models/*.pkl
+models/*.h5
+models/*.joblib
+
+# Results
+results/figures/
+results/*.png
+results/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
